@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here.
 
-## 2026.12.1 - 2026-12-14
+## 2026.12.2 - 2026-12-21
 
 - Base image refresh
 
